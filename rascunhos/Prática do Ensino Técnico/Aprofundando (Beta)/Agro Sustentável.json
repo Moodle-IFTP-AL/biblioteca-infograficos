@@ -1,7 +1,7 @@
 {
  "versao": 1,
  "espaco": "Prática do Ensino Técnico/Aprofundando (Beta)/Agro Sustentável",
- "quando": "2026-12-03T23:19:11.403Z",
+ "quando": "2026-12-03T23:27:17.666Z",
  "autor": "Teste",
  "dados": {
   "campos": {
@@ -103,6 +103,40 @@
     "texto": "",
     "titulo": "",
     "incorporacao": "",
+    "novo": true
+   },
+   {
+    "tipo": "botao",
+    "texto": "",
+    "corBotao": "#79d3f2",
+    "linkBotao": "",
+    "novo": true
+   },
+   {
+    "tipo": "imagem",
+    "texto": "",
+    "imagemUrl": "",
+    "legenda": "",
+    "credito": "",
+    "larguraImagem": 85,
+    "novo": true
+   },
+   {
+    "tipo": "video",
+    "texto": "",
+    "titulo": "",
+    "url": "",
+    "novo": true
+   },
+   {
+    "tipo": "glossario",
+    "texto": "",
+    "termos": [
+     {
+      "termo": "",
+      "definicao": ""
+     }
+    ],
     "novo": true
    }
   ],
