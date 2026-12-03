@@ -1,7 +1,7 @@
 {
  "versao": 1,
  "espaco": "Metodologia Pedagógica/Aprofundando (Beta)",
- "quando": "2026-12-03T16:52:12.772Z",
+ "quando": "2026-12-03T16:52:26.472Z",
  "autor": "Teste",
  "dados": {
   "campos": {
@@ -76,7 +76,7 @@
     },
     {
      "tipo": "inspirar",
-     "texto": "",
+     "texto": "Inspire-se na experiência da Escola Monsenhor e após uma visita técnica, selecione uma situação do mundo do trabalho observada no território e reflita: quais conhecimentos da Formação Geral Básica e da Formação Técnica ajudam a compreendê-la ou enfrentá-la?<br>",
      "titulo": "",
      "linksInspirar": [
       {
@@ -86,7 +86,7 @@
        "tipo": "video"
       }
      ],
-     "novo": true,
+     "novo": false,
      "linkBotao": "",
      "textoBotao": ""
     }
