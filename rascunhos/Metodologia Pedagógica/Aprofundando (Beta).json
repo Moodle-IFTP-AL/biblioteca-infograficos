@@ -1,7 +1,7 @@
 {
  "versao": 1,
  "espaco": "Metodologia Pedagógica/Aprofundando (Beta)",
- "quando": "2026-12-03T16:42:32.285Z",
+ "quando": "2026-12-03T16:46:19.872Z",
  "autor": "Teste",
  "dados": {
   "campos": {
@@ -72,6 +72,20 @@
     {
      "tipo": "dica",
      "texto": "Ao planejar, escolha uma situação do território e pergunte: quais conhecimentos da Formação Geral Básica ajudam a compreendê-la? Quais conhecimentos e procedimentos da Formação Técnica contribuem para investigá-la ou enfrentá-la? Use as respostas para identificar possibilidades de integração.\n<br>\n<br>",
+     "novo": true
+    },
+    {
+     "tipo": "inspirar",
+     "texto": "",
+     "titulo": "",
+     "linksInspirar": [
+      {
+       "texto": "",
+       "desc": "",
+       "url": "",
+       "tipo": "site"
+      }
+     ],
      "novo": true
     }
    ]
