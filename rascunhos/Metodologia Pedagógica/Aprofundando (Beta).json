@@ -1,7 +1,7 @@
 {
  "versao": 1,
  "espaco": "Metodologia Pedagógica/Aprofundando (Beta)",
- "quando": "2026-12-03T16:46:19.872Z",
+ "quando": "2026-12-03T16:51:55.108Z",
  "autor": "Teste",
  "dados": {
   "campos": {
@@ -82,11 +82,13 @@
       {
        "texto": "",
        "desc": "",
-       "url": "",
-       "tipo": "site"
+       "url": "https://www.youtube.com/embed/1PXBSKX-jtM",
+       "tipo": "video"
       }
      ],
-     "novo": true
+     "novo": true,
+     "linkBotao": "",
+     "textoBotao": ""
     }
    ]
   },
