@@ -1,87 +1,64 @@
 {
  "versao": 1,
  "espaco": "PopUps/Editor",
- "quando": "2026-11-26T14:28:27.208Z",
+ "quando": "2026-12-03T21:01:04.255Z",
  "autor": "Teste",
  "dados": {
   "popup": {
-   "titulo": "Gravações do encontro síncrono",
-   "fundo": "https://cdn.jsdelivr.net/gh/Moodle-IFTP-AL/assets-Moodle-SEDUC-AL@main/popup/Popup2.png",
-   "proporcao": 0.7947947947947948,
-   "larguraMaxima": 520,
+   "titulo": "Novo pop-up",
+   "fundo": "https://cdn.jsdelivr.net/gh/Moodle-IFTP-AL/assets-Moodle-SEDUC-AL@main/popup/Popup3.png",
+   "proporcao": 0.8010050251256281,
+   "larguraMaxima": 460,
    "corVeu": "#0a3442",
    "opacidadeVeu": 0.88,
    "raioCartao": 15,
    "elementos": [
     {
-     "id": "mmwxm183jc",
-     "tipo": "texto",
+     "id": "t05fqj3",
+     "tipo": "imagem",
      "caixa": {
-      "x": 12,
-      "y": 17,
-      "largura": 76,
-      "altura": 21
+      "x": 67,
+      "y": 21.5,
+      "largura": 20,
+      "altura": 14
      },
-     "html": "Gravações da 8ª Formação&nbsp;",
-     "tamanho": 32,
-     "cor": "#f04770",
-     "peso": 900,
-     "alinhamento": "center",
-     "alturaLinha": 1.1,
-     "maiusculas": true
+     "url": "https://cdn.jsdelivr.net/gh/Moodle-IFTP-AL/assets-Moodle-SEDUC-AL@main/%C3%8Dcones/Caderno%20Mais.png",
+     "alt": "Caderno Mais"
     },
     {
-     "id": "mmwxm183jd",
-     "tipo": "texto",
-     "caixa": {
-      "x": 13,
-      "y": 40,
-      "largura": 74,
-      "altura": 22
-     },
-     "html": "&nbsp;As gravações já estão disponíveis!<br><br><b>Assista à gravação e responda ao fórum</b> para contabilizar sua participação.",
-     "tamanho": 18,
-     "cor": "#0a3442",
-     "peso": 400,
-     "alinhamento": "center",
-     "alturaLinha": 1.4,
-     "maiusculas": false
-    },
-    {
-     "id": "mmwxm183je",
+     "id": "3bo6gsd",
      "tipo": "botao",
      "caixa": {
-      "x": 12,
-      "y": 66,
-      "largura": 36.5,
-      "altura": 13
+      "x": 25,
+      "y": 72,
+      "largura": 50,
+      "altura": 10
      },
-     "texto": "GRAVAÇÃO METODOLOGIA PEDAGÓGICA",
-     "href": "https://ead.educacao.al.gov.br/mod/forum/view.php?id=27234",
-     "corFundo": "#06d7a0",
-     "corTexto": "#0a3442",
-     "tamanho": 14,
-     "raio": 12,
-     "novaAba": false,
-     "pulsar": false
-    },
-    {
-     "id": "mmwxm183jf",
-     "tipo": "botao",
-     "caixa": {
-      "x": 51.5,
-      "y": 66,
-      "largura": 36.5,
-      "altura": 13
-     },
-     "texto": "GRAVAÇÃO PRÁTICA ENSINO TÉCNICO",
-     "href": "https://ead.educacao.al.gov.br/mod/forum/view.php?id=27235",
-     "corFundo": "#f04770",
+     "texto": "SAIBA MAIS",
+     "href": "https://",
+     "corFundo": "#0a3442",
      "corTexto": "#ffffff",
-     "tamanho": 14,
+     "tamanho": 16,
      "raio": 12,
-     "novaAba": false,
-     "pulsar": false
+     "novaAba": true,
+     "pulsar": true
+    },
+    {
+     "id": "54xsf54",
+     "tipo": "texto",
+     "caixa": {
+      "x": 14.5,
+      "y": 41.5,
+      "largura": 76,
+      "altura": 14
+     },
+     "html": "Novo texto",
+     "tamanho": 22,
+     "cor": "#0a3442",
+     "peso": 800,
+     "alinhamento": "center",
+     "alturaLinha": 1.2,
+     "maiusculas": false
     }
    ]
   }
