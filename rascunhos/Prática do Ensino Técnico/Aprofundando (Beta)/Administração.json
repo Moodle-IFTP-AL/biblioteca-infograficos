@@ -1,7 +1,7 @@
 {
  "versao": 1,
  "espaco": "Prática do Ensino Técnico/Aprofundando (Beta)/Administração",
- "quando": "2026-12-03T20:57:18.583Z",
+ "quando": "2026-12-03T20:59:18.886Z",
  "autor": "Teste",
  "dados": {
   "campos": {
@@ -61,6 +61,38 @@
     ],
     "novo": false,
     "minimizado": true
+   },
+   {
+    "tipo": "dica",
+    "texto": "",
+    "novo": true
+   },
+   {
+    "tipo": "revisar",
+    "texto": "",
+    "idRevisar": "mx81duuklzn24n",
+    "itensRevisar": [],
+    "linkBotao": "",
+    "textoBotao": "",
+    "novo": true
+   },
+   {
+    "tipo": "imagem",
+    "texto": "",
+    "imagemUrl": "",
+    "legenda": "",
+    "credito": "",
+    "larguraImagem": 85,
+    "novo": true
+   },
+   {
+    "tipo": "caixadestaque",
+    "texto": "",
+    "caixaImgUrl": "",
+    "caixaImgSize": 40,
+    "caixaCorFundo": "#0a3442",
+    "caixaCorBorda": "#06d7a0",
+    "novo": true
    }
   ],
   "conclusao": {
