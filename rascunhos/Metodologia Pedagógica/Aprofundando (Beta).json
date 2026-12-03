@@ -1,7 +1,7 @@
 {
  "versao": 1,
  "espaco": "Metodologia Pedagógica/Aprofundando (Beta)",
- "quando": "2026-12-03T16:52:26.472Z",
+ "quando": "2026-12-03T16:52:58.881Z",
  "autor": "Teste",
  "dados": {
   "campos": {
@@ -62,7 +62,7 @@
   ],
   "conclusao": {
    "titulo": "Da Conexão entre Conhecimentos e Aprendizagem ",
-   "texto": "A integração curricular não exige abandonar o planejamento já construído. Ela começa quando você identifica conexões entre a Formação Geral Básica, a Formação Técnica, o território e o mundo do trabalho.<br><br>Os projetos técnicos podem organizar essas relações em torno de situações concretas, mobilizando diferentes conhecimentos para compreender problemas e construir respostas.<br><br>Com intencionalidade pedagógica, essa articulação aproxima as aprendizagens da realidade dos(as) estudantes e contribui para uma formação profissional contextualizada e significativa.<br>[TOMENOTA1]<br>[DICA1]",
+   "texto": "A integração curricular não exige abandonar o planejamento já construído. Ela começa quando você identifica conexões entre a Formação Geral Básica, a Formação Técnica, o território e o mundo do trabalho.<br><br>Os projetos técnicos podem organizar essas relações em torno de situações concretas, mobilizando diferentes conhecimentos para compreender problemas e construir respostas.<br><br>Com intencionalidade pedagógica, essa articulação aproxima as aprendizagens da realidade dos(as) estudantes e contribui para uma formação profissional contextualizada e significativa.<br>[TOMENOTA1]<br>[DICA1]<br>[INSPIRAR1]",
    "blocos": [
     {
      "tipo": "tomenota",
