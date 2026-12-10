@@ -1,7 +1,7 @@
 {
  "versao": 1,
  "espaco": "Prática do Ensino Técnico/Aprofundando (Beta)/Criação Digital e Cultural",
- "quando": "2026-12-10T23:23:01.490Z",
+ "quando": "2026-12-10T23:23:41.922Z",
  "autor": "Teste",
  "dados": {
   "campos": {
@@ -15,11 +15,12 @@
    {
     "tipo": "imagem",
     "texto": "",
-    "imagemUrl": "https://drive.google.com/drive/folders/1wweVHblBcTKDKPaFscK6mIBmdCEYzHdb",
-    "legenda": "",
-    "credito": "",
+    "imagemUrl": "https://drive.google.com/file/d/1k3A3fI93qvt9RUDFf5dBFWHHv0i3f8aD/view?usp=drive_link",
+    "legenda": "Imagem",
+    "credito": "Pessoal",
     "larguraImagem": 85,
-    "novo": true
+    "novo": true,
+    "imagemAlt": "Pessoas decidn"
    }
   ]
  }
