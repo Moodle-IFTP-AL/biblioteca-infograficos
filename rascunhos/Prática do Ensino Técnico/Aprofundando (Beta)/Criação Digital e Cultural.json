@@ -1,7 +1,7 @@
 {
  "versao": 1,
  "espaco": "Prática do Ensino Técnico/Aprofundando (Beta)/Criação Digital e Cultural",
- "quando": "2026-12-10T23:27:07.482Z",
+ "quando": "2026-12-10T23:31:42.273Z",
  "autor": "Teste",
  "dados": {
   "campos": {
@@ -39,6 +39,22 @@
     "incorporacao": "<iframe src=\"https://ead.educacao.al.gov.br/mod/hvp/embed.php?id=22895\" width=\"1098\" height=\"516\" frameborder=\"0\" allowfullscreen=\"allowfullscreen\" title=\"MET-B1-S07-APLI-MULT5\"></iframe><script src=\"https://ead.educacao.al.gov.br/mod/hvp/library/js/h5p-resizer.js\" charset=\"UTF-8\"></script>",
     "novo": false
    }
-  ]
+  ],
+  "conclusao": {
+   "titulo": "",
+   "texto": "[DICA1][TOMENOTA1]",
+   "blocos": [
+    {
+     "tipo": "dica",
+     "texto": "<b>Da Reflexão à Melhoria da Prática&nbsp;</b><br><br>Parabéns por concluir mais esta aula. Analisar&nbsp; os imprevistos da sua prática com atenção e intencionalidade&nbsp; é o que transforma cada ajuste em aprendizado e cada aula seguinte em uma oportunidade de aprimorar o trabalho docente.<br>Siga com energia para a próxima etapa da trilha:&nbsp; sua prática agradece!<br><br>",
+     "novo": false
+    },
+    {
+     "tipo": "tomenota",
+     "texto": "<b>Da Reflexão à Melhoria da Prática&nbsp;</b><br><br>Parabéns por concluir mais esta aula. Analisar&nbsp; os imprevistos da sua prática com atenção e intencionalidade&nbsp; é o que transforma cada ajuste em aprendizado e cada aula seguinte em uma oportunidade de aprimorar o trabalho docente.<br>Siga com energia para a próxima etapa da trilha:&nbsp; sua prática agradece!<br><br>",
+     "novo": false
+    }
+   ]
+  }
  }
 }
