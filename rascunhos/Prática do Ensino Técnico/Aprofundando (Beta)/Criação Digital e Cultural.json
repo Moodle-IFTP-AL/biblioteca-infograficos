@@ -1,7 +1,7 @@
 {
  "versao": 1,
  "espaco": "Prática do Ensino Técnico/Aprofundando (Beta)/Criação Digital e Cultural",
- "quando": "2026-12-10T23:21:43.375Z",
+ "quando": "2026-12-10T23:22:32.402Z",
  "autor": "Teste",
  "dados": {
   "campos": {
@@ -10,6 +10,17 @@
    "titulo": "<b>Do Planejado ao Realizado</b><br><br>",
    "conteudo": "Nenhum plano permanece&nbsp; intacto ao encontro com a turma real.<br>Por mais cuidadoso que seja o seu planejamento, a prática técnica acontece em condições concretas, e situações inesperadas&nbsp; fazem parte da rotina de quem ensina.<br><b><font color=\"#f04770\">Esses desvios não são necessariamente&nbsp; falhas, são oportunidades de aprendizagem sobre a própria prática. Analisar, depois da atividade,&nbsp; o que aconteceu de forma diferente do previsto permite&nbsp; compreender as escolhas feitas durante a atividade, identificar seus efeitos e tornar as decisões pedagógicas cada vez&nbsp; mais intencionais.</font></b><br><br><b>O que Observar</b><br>Ao revisitar uma prática, três perguntas ajudam a identificar os momentos de ajuste:<br><ul><li><b>Tempo: </b>Algo exigiu mais tempo do que o previsto? O quê?<br></li><li><b>Recursos: </b>Você precisou adaptar o uso de recursos durante a atividade? Quais foram?<br></li><li><b>Decisões: </b>Que decisão você tomou para manter o sentido da prática e seguir com ela?<br></li></ul><br>Essas perguntas revelam quando a prática se afastou do planejado e como você respondeu às condições reais de execução.<br><br>",
    "conectando": ""
-  }
+  },
+  "blocos": [
+   {
+    "tipo": "imagem",
+    "texto": "",
+    "imagemUrl": "",
+    "legenda": "",
+    "credito": "",
+    "larguraImagem": 85,
+    "novo": true
+   }
+  ]
  }
 }
