@@ -1,14 +1,14 @@
 {
  "versao": 1,
  "espaco": "Prática do Ensino Técnico/Aprofundando (Beta)/Criação Digital e Cultural",
- "quando": "2026-12-10T23:26:17.949Z",
+ "quando": "2026-12-10T23:27:07.482Z",
  "autor": "Teste",
  "dados": {
   "campos": {
    "infoAula": "<b>Competência:&nbsp;</b><br><b>4 - </b>Planejar, conduzir e mediar práticas técnico-profissionais com rigor e intencionalidade pedagógica: desenvolver a capacidade de planejar e conduzir atividades técnico-profissionais articulando teoria e prática, demonstrar procedimentos com clareza didática, garantir condições de segurança e contextualização, acompanhar o desempenho dos(as) estudantes durante a execução e registrar evidências para orientar intervenções pedagógicas. Envolve dominar os processos do eixo temático, decompor procedimentos em etapas compreensíveis, adaptar práticas ao contexto da escola e oferecer devolutivas construtivas que favoreçam o desenvolvimento técnico dos(as) estudantes.<br><b>Habilidade:&nbsp;</b><br><b>4.1 - </b>Organizar e conduzir oficinas, experimentos e atividades, articulando teoria e prática, demonstrando procedimentos técnicos com clareza didática e orientando os(as) estudantes durante a execução supervisionada.<br><b>4.2 - </b>Garantir que as práticas sejam seguras, contextualizadas e adequadas aos recursos da escola, adaptando procedimentos quando necessário.<br><b>Objetos do Conhecimento:</b><br>Coerência entre planejamento e execução da prática técnica.<br><b>Conteúdos:</b><br><ul><li>O que foi planejado e o que foi realizado.<br></li><li>Relação entre etapas planejadas e desenvolvimento da prática.<br></li><li>Adequação dos procedimentos às condições encontradas.<br></li><li>Ajustes realizados durante a execução.<br></li><li>Decisões que favoreceram ou dificultaram o desenvolvimento da prática.<br></li></ul><b>Objetivo da Aula:</b><br>Analisar a relação entre o planejamento e a execução de uma prática técnica já realizada, identificando decisões e ajustes que assegurem o alcance dos objetivos pretendidos.<br><br>",
    "objetivo": "Identificar situações imprevistas durante a execução de uma aula prática e analisar decisões que permitam ajustar o planejamento sem comprometer os objetivos de aprendizagem.",
    "titulo": "<b>Do Planejado ao Realizado</b><br><br>",
-   "conteudo": "Nenhum plano permanece&nbsp; intacto ao encontro com a turma real.<br>Por mais cuidadoso que seja o seu planejamento, a prática técnica acontece em condições concretas, e situações inesperadas&nbsp; fazem parte da rotina de quem ensina.<br><b><font color=\"#f04770\">Esses desvios não são necessariamente&nbsp; falhas, são oportunidades de aprendizagem sobre a própria prática. Analisar, depois da atividade,&nbsp; o que aconteceu de forma diferente do previsto permite&nbsp; compreender as escolhas feitas durante a atividade, identificar seus efeitos e tornar as decisões pedagógicas cada vez&nbsp; mais intencionais.</font></b><br><br><b>O que Observar</b><br>Ao revisitar uma prática, três perguntas ajudam a identificar os momentos de ajuste:<br><ul><li><b>Tempo: </b>Algo exigiu mais tempo do que o previsto? O quê?<br></li><li><b>Recursos: </b>Você precisou adaptar o uso de recursos durante a atividade? Quais foram?<br></li><li><b>Decisões: </b>Que decisão você tomou para manter o sentido da prática e seguir com ela?<br><br>[INFOGRAFICO1]</li></ul><br>Essas perguntas revelam quando a prática se afastou do planejado e como você respondeu às condições reais de execução.<br><br>[IMAGEM1]<br><br>",
+   "conteudo": "Nenhum plano permanece&nbsp; intacto ao encontro com a turma real.<br>Por mais cuidadoso que seja o seu planejamento, a prática técnica acontece em condições concretas, e situações inesperadas&nbsp; fazem parte da rotina de quem ensina.<br><b><font color=\"#f04770\">Esses desvios não são necessariamente&nbsp; falhas, são oportunidades de aprendizagem sobre a própria prática. Analisar, depois da atividade,&nbsp; o que aconteceu de forma diferente do previsto permite&nbsp; compreender as escolhas feitas durante a atividade, identificar seus efeitos e tornar as decisões pedagógicas cada vez&nbsp; mais intencionais.</font></b><br><br><b>O que Observar</b><br>Ao revisitar uma prática, três perguntas ajudam a identificar os momentos de ajuste:<br><ul><li><b>Tempo: </b>Algo exigiu mais tempo do que o previsto? O quê?<br></li><li><b>Recursos: </b>Você precisou adaptar o uso de recursos durante a atividade? Quais foram?<br></li><li><b>Decisões: </b>Que decisão você tomou para manter o sentido da prática e seguir com ela?<br><br>[INFOGRAFICO1]</li></ul><br>Essas perguntas revelam quando a prática se afastou do planejado e como você respondeu às condições reais de execução.<br><br>[IMAGEM1]<br><br><br>[H5P1]",
    "conectando": ""
   },
   "blocos": [
@@ -36,8 +36,8 @@
     "tipo": "h5p",
     "texto": "aadsdasdasd",
     "titulo": "aasdasdasd",
-    "incorporacao": "",
-    "novo": true
+    "incorporacao": "<iframe src=\"https://ead.educacao.al.gov.br/mod/hvp/embed.php?id=22895\" width=\"1098\" height=\"516\" frameborder=\"0\" allowfullscreen=\"allowfullscreen\" title=\"MET-B1-S07-APLI-MULT5\"></iframe><script src=\"https://ead.educacao.al.gov.br/mod/hvp/library/js/h5p-resizer.js\" charset=\"UTF-8\"></script>",
+    "novo": false
    }
   ]
  }
